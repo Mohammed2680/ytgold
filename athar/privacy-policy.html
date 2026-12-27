@@ -1,1 +1,405 @@
 
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#075B46">
+  <meta name="description" content="سياسة الخصوصية لتطبيق أثر - القرآن الكريم والأذكار والأذان.">
+  <title>سياسة الخصوصية | أثر</title>
+
+  <style>
+    :root {
+      --green: #075B46;
+      --green-dark: #063C30;
+      --green-light: #E7F3ED;
+      --gold: #D5AD62;
+      --background: #F5F8F5;
+      --text: #263A32;
+      --muted: #718078;
+      --border: #E3EAE5;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Tajawal", "Noto Sans Arabic",
+        "Arial", sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.9;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .hero {
+      background: linear-gradient(
+        135deg,
+        var(--green-dark),
+        var(--green),
+        #08765B
+      );
+      color: white;
+      padding: 42px 20px 55px;
+      text-align: center;
+      border-radius: 0 0 30px 30px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 240px;
+      height: 240px;
+      border: 1px solid rgba(255,255,255,.09);
+      border-radius: 50%;
+      top: -120px;
+      right: -80px;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 180px;
+      height: 180px;
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 50%;
+      bottom: -100px;
+      left: -50px;
+    }
+
+    .logo {
+      width: 88px;
+      height: 88px;
+      object-fit: contain;
+      border-radius: 22px;
+      margin-bottom: 12px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero h1 {
+      font-size: 27px;
+      font-weight: 800;
+      margin-bottom: 5px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero p {
+      color: #D8E9E0;
+      font-size: 15px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .updated {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 5px 15px;
+      border: 1px solid rgba(255,255,255,.25);
+      border-radius: 30px;
+      color: #F3E3BB;
+      font-size: 12px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 760px;
+      padding: 22px 16px 40px;
+      margin: -20px auto 0;
+      position: relative;
+    }
+
+    .intro {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 15px rgba(0,0,0,.025);
+    }
+
+    .intro strong {
+      color: var(--green);
+    }
+
+    .section {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 13px;
+      box-shadow: 0 3px 12px rgba(0,0,0,.02);
+    }
+
+    .section h2 {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--green);
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .number {
+      width: 29px;
+      height: 29px;
+      min-width: 29px;
+      background: var(--green-light);
+      color: var(--green);
+      border-radius: 9px;
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 14px;
+    }
+
+    .section p {
+      font-size: 15px;
+      color: #52635A;
+      margin-bottom: 8px;
+    }
+
+    .section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .section ul {
+      padding-right: 22px;
+      color: #52635A;
+      font-size: 15px;
+    }
+
+    .section li {
+      margin-bottom: 5px;
+    }
+
+    .highlight {
+      background: var(--green-light);
+      border-right: 4px solid var(--green);
+      padding: 12px 15px;
+      border-radius: 10px;
+      color: var(--green-dark);
+      font-size: 14px;
+      margin-top: 12px;
+    }
+
+    .contact {
+      background: linear-gradient(
+        135deg,
+        var(--green-dark),
+        var(--green)
+      );
+      color: white;
+      text-align: center;
+      border-radius: 20px;
+      padding: 25px 18px;
+      margin-top: 18px;
+    }
+
+    .contact h2 {
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    .contact p {
+      color: #D7E8DF;
+      font-size: 14px;
+    }
+
+    .contact a {
+      display: inline-block;
+      color: #F5D99C;
+      text-decoration: none;
+      font-weight: 700;
+      margin-top: 12px;
+      direction: ltr;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 10px 15px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    footer strong {
+      color: var(--green);
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 4px;
+    }
+
+    @media (min-width: 600px) {
+      .hero {
+        padding: 55px 20px 65px;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .container {
+        padding-top: 28px;
+      }
+
+      .section {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="hero">
+    <img
+      id="appLogo"
+      class="logo"
+      src="logo.png"
+      alt="شعار تطبيق أثر"
+    >
+
+    <h1>سياسة الخصوصية</h1>
+    <p>أثر - القرآن الكريم والأذكار والأذان</p>
+    <span class="updated">
+      آخر تحديث: 28 ديسمبر 2026
+    </span>
+  </header>
+
+  <main class="container">
+
+    <div class="intro">
+      نحرص في تطبيق <strong>أثر</strong> على احترام خصوصية
+      المستخدم وحماية بياناته، ونسعى إلى تقديم تجربة
+      إسلامية بسيطة وآمنة تساعدك على الاستفادة من
+      خدمات التطبيق.
+      توضح هذه السياسة كيفية تعامل التطبيق مع البيانات
+      والأذونات أثناء استخدامه.
+    </div>
+
+    <section class="section">
+      <h2><span class="number">1</span> تخزين البيانات والخصوصية</h2>
+      <p>
+        يحفظ تطبيق أثر تفضيلات المستخدم وإعداداته،
+        مثل إعدادات الذكر والتقدم اليومي وصفحات القرآن
+        المقروءة وخطة الختمة، محلياً على الجهاز.
+      </p>
+      <p>
+        لا يتطلب التطبيق إنشاء حساب مستخدم، ولا توفر
+        النسخة الحالية مزامنة سحابية لبيانات المستخدم
+        داخل التطبيق.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">2</span> إذن الموقع الجغرافي</h2>
+      <p>
+        قد يطلب التطبيق الوصول إلى موقع الجهاز عند
+        استخدام خدمات مواقيت الصلاة أو تحديد اتجاه القبلة،
+        وذلك لتقديم النتائج المناسبة لموقعك.
+      </p>
+      <p>
+        تُحفظ إحداثيات الموقع واسم الموقع محلياً
+        لاستخدامها في عرض المواقيت والخدمات المرتبطة بها.
+      </p>
+      <p>
+        لا يحتاج التطبيق إلى الوصول إلى الموقع في الخلفية.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">3</span> الإشعارات والتنبيهات</h2>
+      <p>
+        يستخدم التطبيق إشعارات Android لعرض التنبيهات
+        والتذكيرات المرتبطة بمواقيت الصلاة والذكر
+        والصلاة على النبي ﷺ، وفق الخيارات التي يحددها المستخدم.
+      </p>
+      <p>
+        يمكن للمستخدم التحكم في أذونات الإشعارات
+        وإعداداتها من داخل التطبيق أو من إعدادات الجهاز.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">4</span> الأذونات</h2>
+      <p>
+        يطلب التطبيق الأذونات اللازمة لتشغيل الوظائف
+        التي يستخدمها المستخدم، مثل الموقع الجغرافي
+        والإشعارات عند الحاجة.
+      </p>
+      <p>
+        لا تُستخدم الأذونات لأغراض لا ترتبط بوظائف التطبيق.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">5</span> حماية البيانات</h2>
+      <p>
+        نحرص على أن تبقى إعدادات المستخدم وبياناته
+        المحلية محفوظة على جهازه، ولا نوفر في النسخة
+        الحالية خادماً خاصاً بتطبيق أثر لتخزين هذه البيانات.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">6</span> حذف البيانات</h2>
+      <p>
+        يمكن للمستخدم إزالة البيانات المحلية الخاصة
+        بالتطبيق من خلال مسح بيانات التطبيق في إعدادات
+        Android أو إلغاء تثبيت التطبيق.
+      </p>
+      <div class="highlight">
+        ملاحظة: قد تؤدي إزالة بيانات التطبيق أو إلغاء
+        تثبيته إلى فقدان الإعدادات والتقدم المحفوظ محلياً.
+      </div>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">7</span> التعديلات على سياسة الخصوصية</h2>
+      <p>
+        قد نقوم بتحديث سياسة الخصوصية عند إضافة
+        ميزات جديدة أو إجراء تغييرات على طريقة عمل التطبيق.
+        وسيتم نشر النسخة المحدثة من هذه الصفحة مع
+        تعديل تاريخ آخر تحديث.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">8</span> التواصل معنا</h2>
+      <p>
+        إذا كانت لديك أي أسئلة أو استفسارات تتعلق
+        بسياسة الخصوصية أو طريقة عمل التطبيق،
+        يمكنك التواصل معنا عبر البريد الإلكتروني:
+      </p>
+    </section>
+
+    <div class="contact">
+      <h2>نحن نهتم بخصوصيتك</h2>
+      <p>للاستفسارات والدعم الفني</p>
+      <a href="mailto:mtaltawaf23@gmail.com">
+        mtaltawaf23@gmail.com
+      </a>
+    </div>
+
+    <footer>
+      <strong>أثر</strong>
+      <p>القرآن الكريم والأذكار والأذان</p>
+      <p>© 2026 جميع الحقوق محفوظة</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>
